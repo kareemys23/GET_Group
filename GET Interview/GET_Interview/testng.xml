@@ -1,13 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="GET">
-  <test name="GET_Group">
-  	<classes>
-      <class name="test.Register">
-      <methods>
-      	<include name="signup"/>
-      </methods>
-      </class>
-    </classes>
-  </test>
+<suite name="HR Employee Management Test Suite" verbose="1" parallel="false">
+
+    <!-- Login Tests -->
+    <test name="Login Tests">
+        <classes>
+            <class name="tests.LoginTests"/>
+        </classes>
+    </test>
+
+    <!-- Employee CRUD Tests -->
+    <test name="Employee CRUD Tests">
+        <classes>
+            <class name="tests.EmployeeTests"/>
+        </classes>
+    </test>
+
+    <!-- Legacy Registration Test (optional) -->
+    <!--
+    <test name="Legacy Registration Test">
+        <classes>
+            <class name="test.Register">
+                <methods>
+                    <include name="signup"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    -->
+
 </suite>
